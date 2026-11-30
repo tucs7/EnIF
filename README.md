@@ -121,4 +121,4 @@ outputs/generation_runs/
 
 ## Acknowledgments
 
-EnIF builds upon the original [ProteinMPNN](https://github.com/dauparas/ProteinMPNN) implementation and employs Low-Rank Adaptation (LoRA) for parameter-efficient model adaptation.
+EnIF builds upon the original [ProteinMPNN](https://github.com/dauparas/ProteinMPNN) implementation.
