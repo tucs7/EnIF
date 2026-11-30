@@ -122,3 +122,7 @@ outputs/generation_runs/
 ## Acknowledgments
 
 EnIF builds upon the original [ProteinMPNN](https://github.com/dauparas/ProteinMPNN) implementation.
+
+# License
+
+This package is distributed under the MIT License.
