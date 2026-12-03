@@ -13,7 +13,7 @@ The workflow consists of four main steps:
 
 ### Input preparation
 
-Place the reference binder–protein target complex (`crystal.pdb`) and the corresponding conformational ensemble in the `conformers_all` directory.
+Place the reference binder–protein target complex (`crystal.pdb`) and the corresponding conformational ensemble in the `conformers_all` directory. The FRODAN-generated conformational ensembles used in the study can be downloaded from Zenodo.
 
 In the following example, chain A corresponds to the binder to be redesigned, while chain B corresponds to the protein target retained as structural context. Adjust the chain identifiers according to your system.
 
@@ -118,6 +118,13 @@ outputs/generation_runs/
 ├── train48_test/
 └── train70_test/
 ```
+
+## Data availability
+
+The FRODAN-generated conformational ensembles used in the EnIF
+study are publicly available through [Zenodo](https://doi.org/10.5281/zenodo.24801182).
+
+These ensembles can be used as input to the workflow described below.
 
 ## Acknowledgments
 
