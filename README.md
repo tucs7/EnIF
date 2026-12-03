@@ -124,8 +124,6 @@ outputs/generation_runs/
 The FRODAN-generated conformational ensembles used in the EnIF
 study are publicly available through [Zenodo](https://doi.org/10.5281/zenodo.24801182).
 
-These ensembles can be used as input to the workflow described below.
-
 ## Acknowledgments
 
 EnIF builds upon the original [ProteinMPNN](https://github.com/dauparas/ProteinMPNN) implementation.
